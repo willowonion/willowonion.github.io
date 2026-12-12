@@ -1,6 +1,6 @@
-@font-face{font-family:Willow;src:url(/willow.woff2) format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:WillowJP;src:url(/jp-regular.woff2) format('woff2');font-weight:400 500;font-display:swap;unicode-range:U+3000-9FFF,U+F900-FAFF,U+FF00-FFEF}
-@font-face{font-family:WillowJP;src:url(/jp-bold.woff2) format('woff2');font-weight:600 900;font-display:swap;unicode-range:U+3000-9FFF,U+F900-FAFF,U+FF00-FFEF}
+@font-face{font-family:Willow;src:url(/willow.woff2?v=30) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:WillowJP;src:url(/jp-regular.woff2?v=30) format('woff2');font-weight:400 500;font-display:swap;unicode-range:U+3000-9FFF,U+F900-FAFF,U+FF00-FFEF}
+@font-face{font-family:WillowJP;src:url(/jp-bold.woff2?v=30) format('woff2');font-weight:600 900;font-display:swap;unicode-range:U+3000-9FFF,U+F900-FAFF,U+FF00-FFEF}
 :root{
   color-scheme:light;
   --paper:#fdfbf5;--panel:#fffefb;--ink:#192e25;--green:#264f3a;--muted:#526056;
