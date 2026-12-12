@@ -47,7 +47,7 @@ permalink: /fromcard/en/
         <h2>From your Wi-Fi SD card<br>straight to Android</h2>
         <p class="summary">A third-party Android app for transferring photos, videos and files directly from a Wi-Fi SD card. Use it with cameras or other devices that support and power the card.</p>
         <div class="actions"><a href="#install" class="btn primary">Installation<svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><use href="/symbols.svg#down"/></svg></a><a href="#guide" class="btn secondary">User guide<svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><use href="/symbols.svg#right"/></svg></a></div>
-        <p class="meta">Android 10+ <span>·</span> 1.0.0 <span>·</span> Build 29</p>
+        <p class="meta">Android 10+ <span>·</span> 1.0.0</p>
       </div>
       <div class="showcase">
         <div class="print first"><img alt="" src="/tetons.jpg"></div>
@@ -62,9 +62,9 @@ permalink: /fromcard/en/
       <nav aria-label="On this page">
         <a href="#features">Features</a>
         <a href="#cards">Card compatibility</a>
-        <a href="#install">Install and update</a>
+        <a href="#install">Installation</a>
         <a href="#guide">Connect and download</a>
-        <a href="#flashair">FlashAir writes and deletion</a>
+        <a href="#flashair">Writing to FlashAir and deleting files</a>
         <a href="#support">Limitations and reports</a>
         <a href="#licenses">Licenses and trademarks</a>
       </nav>
@@ -73,9 +73,9 @@ permalink: /fromcard/en/
         <nav aria-label="On this page">
         <a href="#features">Features</a>
         <a href="#cards">Card compatibility</a>
-        <a href="#install">Install and update</a>
+        <a href="#install">Installation</a>
         <a href="#guide">Connect and download</a>
-        <a href="#flashair">FlashAir writes and deletion</a>
+        <a href="#flashair">Writing to FlashAir and deleting files</a>
         <a href="#support">Limitations and reports</a>
         <a href="#licenses">Licenses and trademarks</a>
         </nav>
@@ -84,30 +84,39 @@ permalink: /fromcard/en/
     <div class="article">
       <section id="features">
         <h2>Features</h2>
-        <div class="features"><figure><div class="phone"><img src="/gallery-en.webp" alt="Choose originals" width="780" height="1600" loading="lazy"></div><figcaption><h3>Choose originals</h3><p>Select a RAW+JPEG pair or just one format. See EXIF details and preview supported RAW files and videos.</p></figcaption></figure><figure><div class="phone"><img src="/connect-en.webp" alt="Direct connection" width="780" height="1600" loading="lazy"></div><figcaption><h3>Direct connection</h3><p>Join the card’s Wi-Fi and transfer files without an account. You can choose to save connection details on this device.</p></figcaption></figure><figure><div class="phone"><img src="/settings-en.webp" alt="Manage files" width="780" height="1600" loading="lazy"></div><figcaption><h3>Manage files</h3><p>Track completed imports and choose a start tab. FlashAir also supports experimental file uploads and optional deletion.</p></figcaption></figure></div><small>Build 29 interface with sample files</small>
+        <div class="features"><figure><div class="phone"><img src="/gallery-en.webp" alt="Choose originals" width="780" height="1600" loading="lazy"></div><figcaption><h3>Choose originals</h3><p>Select a RAW+JPEG pair or just one format. See EXIF details and preview supported RAW files and videos.</p></figcaption></figure><figure><div class="phone"><img src="/connect-en.webp" alt="Direct connection" width="780" height="1600" loading="lazy"></div><figcaption><h3>Direct connection</h3><p>Join the card’s Wi-Fi and transfer files without an account. You can choose to save connection details on this device.</p></figcaption></figure><figure><div class="phone"><img src="/settings-en.webp" alt="Manage files" width="780" height="1600" loading="lazy"></div><figcaption><h3>Manage files</h3><p>Track completed imports and choose a start tab. On supported FlashAir cards, transfer general files in both directions and delete selected originals.</p></figcaption></figure></div><small>Screens shown with sample files.</small>
       </section>
       <section id="cards">
         <h2>Card compatibility</h2>
-        <table><tbody><tr><th scope="row">FlashAir</th><td>Connection, photo browsing and file overwrite tested with an E-PM2 and W-04. Deletion awaits hardware testing.</td></tr><tr><th scope="row">ez Share · Transcend Wi-Fi SD · PQI Air Card</th><td>Experimental browsing and downloads. Not yet tested on hardware.</td></tr><tr><th scope="row">Eye-Fi X2</th><td>Experimental reception only. Requires an existing upload key. Mobi models are unsupported.</td></tr><tr><th scope="row">URAS</th><td>Connection test for cards that may use the ez Share format.</td></tr></tbody></table>
+        <table><tbody><tr><th scope="row">FlashAir</th><td>Connection, photo browsing and overwriting files with the same name were verified on an OLYMPUS PEN mini E-PM2 with a FlashAir W-04. Deletion has not been tested on hardware.</td></tr><tr><th scope="row">ez Share · Transcend Wi-Fi SD · PQI Air Card</th><td>Experimental browsing and downloads. Not yet tested on hardware.</td></tr><tr><th scope="row">Eye-Fi X2</th><td>Experimental reception only. Requires an existing upload key. Mobi models are unsupported.</td></tr><tr><th scope="row">URAS</th><td>Connection test for cards that may use the ez Share format.</td></tr></tbody></table>
       </section>
       <section id="install">
-        <h2>Install and update</h2>
-        <p>For versions already published, open the APK from GitHub Releases on Android 10 or later and follow the installation prompts. Repository access is required.</p>
-        <p>Build 29 is signed by WillowOnion. The release version installs separately from the test app. FromCard is not on Google Play.</p><a href="https://github.com/willowonion/FromCard/releases/tag/v1.0.0-build29" class="btn primary"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub Releases<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a><h3>1.0.0 · Build 29</h3><p>Optional FlashAir deletion is new in this build. Select downloaded files only, review each path, type and size, then check the updated free space if the card reports it.</p>
+        <h2>Installation</h2>
+        <p>FromCard requires Android 10 or later. Download the APK on your phone, open it and follow the installation prompts.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/willowonion/FromCard-Releases/releases/download/v1.0.0/FromCard-1.0.0-build29.apk">Download APK<svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><use href="/symbols.svg#down"/></svg></a>
+          <a class="view" href="https://github.com/willowonion/FromCard-Releases/releases/latest">GitHub Releases<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a>
+        </div>
       </section>
       <section id="guide">
         <h2>Connect and download</h2>
         <ol><li>Insert the card and turn on the device. Keep it awake during transfers.</li><li>Choose your card in the Wi-Fi card menu and accept the Android connection request. If already connected, open the connected card.</li><li>Select photos, videos or files and download them. See the guide under Settings for initial setup by card.</li></ol><p><code>Download/FromCard/</code> · Photos / RAW / Videos / Files</p><a href="/fromcard/privacy/en/#wifi" class="view">Manage Wi-Fi credentials<svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><use href="/symbols.svg#right"/></svg></a>
       </section>
       <section id="flashair">
-        <h2>FlashAir writes and deletion</h2>
-        <p>FlashAir requires UPLOAD=1. In Files, send ordinary files to the root or an existing folder. Overwriting first backs up the old file to Download/FromCard/Backups/ on the phone.</p>
-        <p>Deletion is off by default. Once enabled, deleting only the JPEG keeps its paired RAW. Deletion cannot be undone. Copies on the phone remain intact.</p><p class="warning">Check a backup and stop recording or shooting first. Keep power on during the operation. Restart the camera before shooting again, even after an error.</p>
+        <h2>Writing to FlashAir and deleting files</h2>
+        <p>Writing and deletion require a compatible FlashAir card with <code>UPLOAD=1</code>. FromCard does not change your card settings.</p>
+        <p class="warning">Check backups first and stop all activity on the card. Keep the device powered on until the operation finishes. <strong>Even after an error or interruption, turn the device holding the card off and back on before using it again.</strong> You are responsible for data loss or file damage caused by ignoring these precautions.</p>
+        <h3>Two-way file transfers</h3>
+        <p>General files can be transferred in both directions. To send files from your phone, open <strong>Files</strong> and choose the card root or an existing folder. Photos, RAW files and videos can only be transferred from the card to your phone.</p>
+        <p>If the name is taken, skip the file, keep both with a numbered name such as <code>notes (1).txt</code>, or overwrite it. Before overwriting, FromCard saves and verifies a backup in <code>Download/FromCard/Backups/</code> on your phone.</p>
+        <h3>Delete originals on the card</h3>
+        <p>You can delete <strong>photos, RAW files, videos and general files</strong> from the card. Deletion is off by default. Enable it in Settings, then select the files. Deletion is permanent. Copies on your phone are kept.</p>
+        <p>Use the downloaded-only selection to keep files you have not saved yet. Manual selection can include originals you have not downloaded. In Photos, deleting only a JPEG keeps its paired RAW file and vice versa. Review the paths, count and size before confirming.</p>
       </section>
       <section id="support">
         <h2>Limitations and reports</h2>
-        <p>Sleep can interrupt transfers. Preview availability varies by card and file. Settings and import history do not migrate automatically between packages.</p>
-        <p>Include the card, device, Android version, app build and steps to reproduce. Leave out passwords and Eye-Fi keys.</p><a href="mailto:willowonion.contact@gmail.com" class="view"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+        <p>Sleep can interrupt transfers. Preview availability varies by card and file.</p>
+        <p>Include the card, device, Android version, app version and steps to reproduce. Leave out passwords and Eye-Fi keys.</p><a href="mailto:willowonion.contact@gmail.com" class="view"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
       </section>
       <section id="licenses">
         <h2>Licenses and trademarks</h2>
