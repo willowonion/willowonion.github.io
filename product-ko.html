@@ -2,4 +2,135 @@
 layout: null
 permalink: /fromcard/
 ---
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>FromCard</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/willowonion.png"></head><body><a class="skip" href="#main">본문으로</a><header><a class="word" href="/"><img class="" src="/willowonion.png" alt="">WillowOnion</a><nav aria-label="Language"><a lang="ko" hreflang="ko" href="/fromcard/" aria-current="page">한국어</a> <a lang="en" hreflang="en" href="/fromcard/en/">English</a> <a lang="ja" hreflang="ja" href="/fromcard/ja/">日本語</a></nav></header><main id="main"><div class="hero"><div><h1>FromCard</h1><h2>Wi-Fi SD 카드의 원본 파일을 Android로</h2><p>카드에 직접 연결해 사진, RAW, 영상, 일반 파일을 휴대폰에 저장하는 비공식 유틸리티입니다. 카메라와 그 밖의 호환 SD 장비에서 카드를 사용할 수 있습니다. 장비별 전원 공급과 카드 호환성을 확인하세요.</p></div><img class="" src="/fromcard.webp" alt="FromCard"></div><section><h2>어떤 파일을 옮길 수 있나요?</h2><p>JPEG와 RAW를 따로 보거나 RAW+JPEG 촬영분을 함께 선택할 수 있습니다. EXIF 촬영 정보를 확인하고 지원되는 RAW·영상의 미리보기를 표시합니다. 미리보기를 읽을 수 있는지는 파일 형식과 카드에 따라 다릅니다.</p><div class="row"><figure><img class="" src="/fromcard-connect.webp" alt="Wi-Fi 카드 연결 창 · 빌드 25 앱 화면"><figcaption>Wi-Fi 카드 연결 창 · 빌드 25 앱 화면</figcaption></figure><figure><img class="" src="/fromcard-settings.webp" alt="Android 앱의 라이선스 정보 화면 · 이전 테스트 빌드"><figcaption>Android 앱의 라이선스 정보 화면 · 이전 테스트 빌드</figcaption></figure></div></section><section><h2>카드별 검증 상태</h2><table><tr><th scope="row">FlashAir</th><td>우선 개발 대상. 실물 전송 검증 전</td></tr><tr><th scope="row">ez Share · Transcend Wi-Fi SD · PQI Air Card</th><td>실험적 목록 탐색·다운로드. 실물 미검증</td></tr><tr><th scope="row">Eye-Fi X2</th><td>실험적 수신 전용. 기존 업로드 키 필요. Mobi 계열 제외</td></tr><tr><th scope="row">URAS</th><td>ez Share 형식의 응답 여부를 확인하는 연결 시험</td></tr></table></section><section><h2>연결과 저장</h2><ol><li>기기에 카드를 넣고 전원을 켭니다. 카드가 동작하는 동안 전원을 유지하세요.</li><li>FromCard의 Wi-Fi 카드 연결에서 모델을 고르고 Android 연결 요청을 승인합니다. 이미 해당 Wi-Fi에 연결했다면 ‘이미 연결된 카드 열기’를 누릅니다.</li><li>사진·영상·파일에서 항목을 선택하고 다운로드합니다. 카드별 초기 설정은 앱의 설정 → 사용 가이드에서 확인하세요.</li></ol><p><code>Download/FromCard/</code> · Photos / RAW / Videos / Files</p></section><section><h2>설치와 변경 이력</h2><p>Android 10 이상이 필요합니다. GitHub Releases에서 접근 권한이 있는 사용자는 버전별 APK와 변경 이력을 확인할 수 있습니다. Android에서 다운로드한 APK를 열고 설치를 승인하세요. 기존 개인 계정의 테스트 앱과 새 정식 패키지는 별도로 설치됩니다. Google Play 출시는 준비 중입니다.</p><a class="" href="https://github.com/willowonion/FromCard/releases">GitHub Releases</a></section><section><h2>알려진 제한과 제보</h2><p>카메라 절전으로 연결이 끊길 수 있습니다. 새 패키지는 이전 앱의 설정과 중복 다운로드 기록을 가져오지 않습니다. 호환성 제보 시 카드·기기 모델, Android 버전, 앱 빌드와 재현 단계를 알려주세요. Wi-Fi 암호와 Eye-Fi 키는 보내지 마세요.</p><a class="" href="mailto:willowonion.contact@gmail.com">willowonion.contact@gmail.com</a></section><section><h2>라이선스와 상표</h2><p>앱에 포함된 AndroidX ExifInterface 및 런타임 의존성에는 Apache License 2.0, Pretendard 글꼴에는 SIL Open Font License 1.1이 적용됩니다. 원문과 카드 프로토콜 참고 자료는 앱 설정의 라이선스 정보에 있습니다. FromCard 자체 코드에는 공개 재배포 라이선스가 지정되어 있지 않습니다.</p><p>FlashAir는 KIOXIA, ez Share는 LZeal Information Technology, Transcend는 Transcend Information, PQI는 Power Quotient International의 상표입니다. Eye-Fi 등 기타 제품명은 각 권리자에게 귀속됩니다.</p></section></main><footer><span>© 2026 WillowOnion</span><a class="" href="/fromcard/">FromCard</a><a class="" href="/fromcard/privacy/">개인정보처리방침</a><a class="" href="mailto:willowonion.contact@gmail.com">문의</a></footer></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FromCard · WillowOnion</title>
+  <meta name="description" content="카드에 직접 연결해 사진, 동영상, 일반 파일을 옮기는 비공식 Android 앱입니다. 카메라를 비롯해 호환되는 Wi-Fi SD 카드에 전원을 공급하는 기기에서 사용할 수 있습니다.">
+  <link rel="canonical" href="https://willowonion.github.io/fromcard/">
+  <link rel="alternate" hreflang="ko" href="https://willowonion.github.io/fromcard/">
+  <link rel="alternate" hreflang="en" href="https://willowonion.github.io/fromcard/en/">
+  <link rel="alternate" hreflang="ja" href="https://willowonion.github.io/fromcard/ja/">
+  <link rel="icon" href="/fromcard.webp">
+  <link rel="preload" href="/willow.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { const theme=localStorage.getItem('appearance'); if (['dark','light'].includes(theme)) document.documentElement.dataset.theme=theme; } catch {}</script>
+  <link rel="stylesheet" href="/style.css?v=29">
+  <script defer src="/site.js?v=29"></script>
+</head>
+<body class="product" id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="header">
+  <div class="wrap bar">
+    <a href="/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a>
+    <nav class="wide" aria-label="메뉴"><a href="/">홈</a><a href="/fromcard/" aria-current="page">FromCard</a><a href="/fromcard/privacy/">개인정보처리방침</a></nav>
+    <div class="utilities">
+      <details class="languages">
+        <summary aria-label="언어 선택"><svg aria-hidden="true" class="icon globe" viewBox="0 0 24 24"><use href="/symbols.svg#globe"/></svg><span>한국어</span><svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="언어"><a lang="ko" hreflang="ko" href="/fromcard/" aria-current="page">한국어</a><a lang="en" hreflang="en" href="/fromcard/en/">English</a><a lang="ja" hreflang="ja" href="/fromcard/ja/">日本語</a></nav>
+      </details>
+      <button class="theme" type="button" aria-label="다크 모드" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><use href="/symbols.svg#moon"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><use href="/symbols.svg#sun"/></svg></button>
+      <details class="mobile-menu">
+        <summary aria-label="메뉴"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><use href="/symbols.svg#menu"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><use href="/symbols.svg#close"/></svg></summary>
+        <nav aria-label="메뉴"><a href="/">홈</a><a href="/fromcard/" aria-current="page">FromCard</a><a href="/fromcard/privacy/">개인정보처리방침</a><a href="https://github.com/willowonion">GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="product-hero">
+    <div class="wrap">
+      <div class="lead">
+        <h1 class="titleline"><img width="68" height="68" alt="" src="/fromcard.webp"><span>From<span>Card</span></span></h1>
+        <h2>Wi-Fi SD 카드에서<br>원본 그대로 휴대폰으로</h2>
+        <p class="summary">카드에 직접 연결해 사진, 동영상, 일반 파일을 옮기는 비공식 Android 앱입니다. 카메라를 비롯해 호환되는 Wi-Fi SD 카드에 전원을 공급하는 기기에서 사용할 수 있습니다.</p>
+        <div class="actions"><a href="#install" class="btn primary">설치 안내<svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><use href="/symbols.svg#down"/></svg></a><a href="#guide" class="btn secondary">사용 가이드<svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><use href="/symbols.svg#right"/></svg></a></div>
+        <p class="meta">Android 10+ <span>·</span> 1.0.0 <span>·</span> Build 29</p>
+      </div>
+      <div class="showcase">
+        <div class="print first"><img alt="" src="/tetons.jpg"></div>
+        <div class="print second"><img alt="" src="/prismatic.jpg"></div>
+        <div class="phone"><img src="/gallery-ko.webp" alt="FromCard 사진 라이브러리의 샘플 화면" width="780" height="1600" loading="eager"></div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap documents">
+    <aside class="toc">
+      <div class="toc-title">목차</div>
+      <nav aria-label="목차">
+        <a href="#features">주요 기능</a>
+        <a href="#cards">카드별 지원 현황</a>
+        <a href="#install">설치와 변경 이력</a>
+        <a href="#guide">연결과 다운로드</a>
+        <a href="#flashair">FlashAir 쓰기와 삭제</a>
+        <a href="#support">알려진 문제와 제보</a>
+        <a href="#licenses">라이선스와 상표</a>
+      </nav>
+      <details>
+        <summary>목차<svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="목차">
+        <a href="#features">주요 기능</a>
+        <a href="#cards">카드별 지원 현황</a>
+        <a href="#install">설치와 변경 이력</a>
+        <a href="#guide">연결과 다운로드</a>
+        <a href="#flashair">FlashAir 쓰기와 삭제</a>
+        <a href="#support">알려진 문제와 제보</a>
+        <a href="#licenses">라이선스와 상표</a>
+        </nav>
+      </details>
+    </aside>
+    <div class="article">
+      <section id="features">
+        <h2>주요 기능</h2>
+        <div class="features"><figure><div class="phone"><img src="/gallery-ko.webp" alt="원본 선택" width="780" height="1600" loading="lazy"></div><figcaption><h3>원본 선택</h3><p>RAW+JPEG 한 쌍을 함께 받거나 원하는 형식만 고르세요. 촬영 정보(EXIF)와 지원되는 RAW·영상의 미리보기를 확인할 수 있습니다.</p></figcaption></figure><figure><div class="phone"><img src="/connect-ko.webp" alt="카드에 바로 연결" width="780" height="1600" loading="lazy"></div><figcaption><h3>카드에 바로 연결</h3><p>카드의 Wi-Fi에 연결하면 계정 없이 파일을 옮길 수 있습니다. 원하는 경우 재연결에 필요한 정보를 이 기기에 저장하세요.</p></figcaption></figure><figure><div class="phone"><img src="/settings-ko.webp" alt="파일 관리" width="780" height="1600" loading="lazy"></div><figcaption><h3>파일 관리</h3><p>이전에 받은 파일을 구분하고 첫 화면을 선택할 수 있습니다. FlashAir에서는 일반 파일 전송과 원본 삭제도 설정할 수 있습니다.</p></figcaption></figure></div><small>빌드 29 앱 화면 · 샘플 파일 사용</small>
+      </section>
+      <section id="cards">
+        <h2>카드별 지원 현황</h2>
+        <table><tbody><tr><th scope="row">FlashAir</th><td>E-PM2와 W-04에서 연결, 사진 탐색, 일반 파일 덮어쓰기를 확인했습니다. 원본 삭제는 실기 검증 전입니다.</td></tr><tr><th scope="row">ez Share · Transcend Wi-Fi SD · PQI Air Card</th><td>목록 탐색과 다운로드를 실험적으로 지원합니다. 실물 검증 전입니다.</td></tr><tr><th scope="row">Eye-Fi X2</th><td>수신 전용 시험 기능입니다. 기존 업로드 키가 필요하며 Mobi 계열은 지원하지 않습니다.</td></tr><tr><th scope="row">URAS</th><td>ez Share 형식으로 응답하는지 확인하는 연결 시험입니다.</td></tr></tbody></table>
+      </section>
+      <section id="install">
+        <h2>설치와 변경 이력</h2>
+        <p>배포된 버전은 Android 10 이상에서 GitHub Releases의 APK를 열어 설치할 수 있습니다. 비공개 저장소 접근 권한이 필요합니다.</p>
+        <p>빌드 29는 정식 서명을 준비하고 있습니다. 정식 버전은 기존 테스트 앱과 별도로 설치됩니다. Google Play에는 출시하지 않았습니다.</p><a href="https://github.com/willowonion/FromCard/releases" class="btn primary"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub Releases<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a><h3>1.0.0 · Build 29</h3><p>FlashAir 원본 삭제 설정을 추가했습니다. 다운로드한 파일만 선택할 수 있고, 삭제 전에는 파일별 경로·형식·용량을 확인할 수 있습니다. 삭제 후 카드에서 제공하는 여유 공간을 다시 읽습니다.</p>
+      </section>
+      <section id="guide">
+        <h2>연결과 다운로드</h2>
+        <ol><li>카드를 기기에 넣고 전원을 켜세요. 전송 중에 절전 모드로 전환되지 않도록 설정하세요.</li><li>앱에서 Wi-Fi 카드 연결을 누르고 카드 모델을 고른 뒤 Android의 연결 요청을 승인하세요. 이미 연결했다면 ‘이미 연결된 카드 열기’를 누르세요.</li><li>사진, 영상, 파일 탭에서 항목을 선택하고 다운로드하세요. 카드별 초기 설정은 설정 → 사용 가이드에서 확인할 수 있습니다.</li></ol><p><code>Download/FromCard/</code> · Photos / RAW / Videos / Files</p><a href="/fromcard/privacy/#wifi" class="view">Wi-Fi 암호 저장 및 삭제<svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><use href="/symbols.svg#right"/></svg></a>
+      </section>
+      <section id="flashair">
+        <h2>FlashAir 쓰기와 삭제</h2>
+        <p>FlashAir의 UPLOAD=1 설정이 필요합니다. 파일 탭에서 일반 파일을 카드의 루트나 기존 폴더로 보낼 수 있습니다. 덮어쓰기는 기존 파일을 휴대폰의 Download/FromCard/Backups/에 백업한 뒤 진행합니다.</p>
+        <p>‘SD 카드 원본 삭제 허용’은 기본적으로 꺼져 있습니다. 켠 뒤 JPEG만 선택하면 같은 촬영분의 RAW는 남습니다. 원본 삭제는 되돌릴 수 없으며 휴대폰의 사본은 유지됩니다.</p><p class="warning">먼저 백업을 확인하고 촬영과 녹화를 멈추세요. 작업 중 전원을 유지하고, 오류가 나더라도 다음 촬영 전에는 카메라를 껐다 켜세요.</p>
+      </section>
+      <section id="support">
+        <h2>알려진 문제와 제보</h2>
+        <p>장비가 절전 상태로 들어가면 연결이 끊길 수 있습니다. 카드·파일에 따라 미리보기를 표시하지 못할 수 있습니다. 패키지명이 다른 이전 앱의 설정과 다운로드 기록은 자동 이전되지 않습니다.</p>
+        <p>제보할 때는 카드와 장비 모델, Android 버전, 앱 빌드, 재현 순서를 적어 주세요. Wi-Fi 암호와 Eye-Fi 키는 보내지 마세요.</p><a href="mailto:willowonion.contact@gmail.com" class="view"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+      </section>
+      <section id="licenses">
+        <h2>라이선스와 상표</h2>
+        <p>앱의 AndroidX ExifInterface와 런타임 의존성에는 Apache License 2.0, Pretendard에는 SIL Open Font License 1.1이 적용됩니다. 앱 설정에서 라이선스 원문과 참고 자료를 볼 수 있습니다. FromCard 자체 코드에는 공개 재배포 라이선스가 지정되어 있지 않습니다.</p>
+        <p>FlashAir는 KIOXIA, ez Share는 LZeal Information Technology, Transcend는 Transcend Information, PQI는 Power Quotient International의 상표입니다. Eye-Fi 등 기타 상표는 각 권리자에게 귀속됩니다.</p>
+        <p>홈페이지 글꼴은 다음 무료 글꼴의 웹용 부분 집합입니다. <a href="/Pretendard-LICENSE.txt">Pretendard</a> · <a href="/NotoSansJP-LICENSE.txt">Noto Sans CJK JP</a> (SIL OFL 1.1)</p>
+        <p>홈페이지의 카메라 삽화는 생성형 AI로 제작했습니다. 샘플 사진 · <a href="https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg">Ansel Adams / National Archives</a> · <a href="https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring.jpg">Jim Peaco / NPS</a> · <a href="https://commons.wikimedia.org/wiki/File:AS08-14-2383.jpg">William Anders / NASA</a></p>
+      </section>
+      <a href="#top" class="view top">맨 위로<svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><use href="/symbols.svg#up"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><a href="/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a><small>© 2026 WillowOnion</small></div>
+    <nav aria-label="사이트 정보">
+      <a href="/fromcard/">FromCard</a><a href="/fromcard/privacy/">개인정보처리방침</a><a href="/fromcard/#licenses">라이선스</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:willowonion.contact@gmail.com"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+      <a href="https://github.com/willowonion"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

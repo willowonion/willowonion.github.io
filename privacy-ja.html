@@ -2,4 +2,136 @@
 layout: null
 permalink: /fromcard/privacy/ja/
 ---
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>プライバシーポリシー · FromCard</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/willowonion.png"></head><body><a class="skip" href="#main">本文へ</a><header><a class="word" href="/ja/"><img class="" src="/willowonion.png" alt="">WillowOnion</a><nav aria-label="Language"><a lang="ko" hreflang="ko" href="/fromcard/privacy/">한국어</a> <a lang="en" hreflang="en" href="/fromcard/privacy/en/">English</a> <a lang="ja" hreflang="ja" href="/fromcard/privacy/ja/" aria-current="page">日本語</a></nav></header><main id="main"><div class="details"><h1>プライバシーポリシー</h1><p class="muted">施行日 2026年12月8日 · FromCard / WillowOnion</p><section><h2>運営者と適用範囲</h2><p>WillowOnion（버들양파）は個人開発者のブランドです。本方針は Android アプリ FromCard、製品サイト、お問い合わせメールに適用されます。個人情報に関するご連絡先は willowonion.contact@gmail.com です。</p></section><section><h2>カードへの接続</h2><p>入力した Wi-Fi 名（SSID）とパスワードを、カードに接続するため Android に渡します。パスワードをアプリの設定やサーバーに保存することはありません。Android が接続先の選択を記憶する場合があります。Android のバージョンにより、付近のデバイス、ローカルネットワーク、または Wi-Fi 検出用の位置情報権限を求めます。端末の GPS 位置は取得しません。</p></section><section><h2>写真・動画・ファイル</h2><p>選択した元ファイルをカードから端末へコピーします。一覧とプレビューのため、名前、パス、サイズ、更新日時および内容の一部を読み取ります。写真の詳細には機種、レンズ、撮影日時、露出などを表示します。元ファイルにはカメラが記録した GPS 情報が残る場合があります。ファイルやメタデータを開発者へ送信する機能はありません。</p></section><section><h2>端末に残る情報</h2><p>元ファイルは Download/FromCard 以下に種類別に保存され、ファイルアプリで削除するまで残ります。旧版の保存先は異なる場合があります。アプリ専用領域には開始タブと転送履歴（カードまたはセッション ID、パス、サイズ、更新日時、保存先 URI）を保存します。Eye-Fi の受信履歴にはカードの MAC アドレスと転送識別値も含まれます。プレビューにはメモリを、受信中は一時キャッシュを使用する場合があります。Eye-Fi のアップロードキーは受信に使用し、アプリ設定には保存しません。</p></section><section><h2>通信と外部サービス</h2><p>アカウント、広告・アクセス解析 SDK、開発者への自動エラー送信機能はありません。カードの一覧取得、ファイル要求および Eye-Fi の認証と応答はローカルネットワークで行います。旧型カードの HTTP 通信は暗号化されません。信頼できるネットワークでご利用ください。AndroidX ExifInterface は端末内で写真情報を読み取ります。説明書、GitHub、ウェブサイト、メールは利用者の操作で外部アプリに開きます。</p></section><section><h2>サイトとお問い合わせ</h2><p>サイト独自の広告、解析スクリプト、トラッキング Cookie はありません。ホスティング事業者の GitHub は安全確保のため訪問者の IP アドレスを記録します。問い合わせ時は Google の Gmail が送信元アドレス、本文、利用者が選んだ添付ファイルを処理します。開発者は回答と不具合調査に使用し、対応終了後30日以内に保管分を削除します。法令が一定期間の保管を求める場合はその期間に限ります。販売や広告目的の提供は行いません。各事業者による処理には各社の方針が適用されます。</p></section><section><h2>削除・権利・更新</h2><p>ダウンロードは端末のファイルアプリで削除できます。専用設定と履歴は Android の「設定 → アプリ → FromCard → ストレージ → データを削除」で消去できます。共有フォルダのダウンロードはアンインストール後も残ります。Android のアプリバックアップは無効です。メーカー独自の端末移行や利用者が作成したコピーは異なる場合があります。問い合わせ記録の開示、訂正、削除、処理の制限はメールでご依頼ください。開発者は端末のファイルを遠隔削除できません。変更内容と施行日はこのページに掲載します。</p></section><p><a class="" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> · <a class="" href="https://policies.google.com/privacy">Google Privacy Policy</a></p></div></main><footer><span>© 2026 WillowOnion</span><a class="" href="/fromcard/ja/">FromCard</a><a class="" href="/fromcard/privacy/ja/">プライバシーポリシー</a><a class="" href="mailto:willowonion.contact@gmail.com">お問い合わせ</a></footer></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>プライバシーポリシー · FromCard</title>
+  <meta name="description" content="Wi-Fi の接続情報は初期設定では保存しません。保存を選ぶと、Wi-Fi 名とパスワードを暗号化して端末内に保管します。">
+  <link rel="canonical" href="https://willowonion.github.io/fromcard/privacy/ja/">
+  <link rel="alternate" hreflang="ko" href="https://willowonion.github.io/fromcard/privacy/">
+  <link rel="alternate" hreflang="en" href="https://willowonion.github.io/fromcard/privacy/en/">
+  <link rel="alternate" hreflang="ja" href="https://willowonion.github.io/fromcard/privacy/ja/">
+  <link rel="icon" href="/fromcard.webp">
+  <link rel="preload" href="/willow.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { const theme=localStorage.getItem('appearance'); if (['dark','light'].includes(theme)) document.documentElement.dataset.theme=theme; } catch {}</script>
+  <link rel="stylesheet" href="/style.css?v=29">
+  <script defer src="/site.js?v=29"></script>
+</head>
+<body class="privacy" id="top">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="header">
+  <div class="wrap bar">
+    <a href="/ja/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a>
+    <nav class="wide" aria-label="メニュー"><a href="/ja/">ホーム</a><a href="/fromcard/ja/">FromCard</a><a href="/fromcard/privacy/ja/" aria-current="page">プライバシーポリシー</a></nav>
+    <div class="utilities">
+      <details class="languages">
+        <summary aria-label="言語の選択"><svg aria-hidden="true" class="icon globe" viewBox="0 0 24 24"><use href="/symbols.svg#globe"/></svg><span>日本語</span><svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="言語"><a lang="ko" hreflang="ko" href="/fromcard/privacy/">한국어</a><a lang="en" hreflang="en" href="/fromcard/privacy/en/">English</a><a lang="ja" hreflang="ja" href="/fromcard/privacy/ja/" aria-current="page">日本語</a></nav>
+      </details>
+      <button class="theme" type="button" aria-label="ダークモード" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><use href="/symbols.svg#moon"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><use href="/symbols.svg#sun"/></svg></button>
+      <details class="mobile-menu">
+        <summary aria-label="メニュー"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><use href="/symbols.svg#menu"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><use href="/symbols.svg#close"/></svg></summary>
+        <nav aria-label="メニュー"><a href="/ja/">ホーム</a><a href="/fromcard/ja/">FromCard</a><a href="/fromcard/privacy/ja/" aria-current="page">プライバシーポリシー</a><a href="https://github.com/willowonion">GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap policy-head">
+    <a href="/fromcard/ja/" class="product-link"><img alt="" width="26" height="26" src="/fromcard.webp"> FromCard</a>
+    <h1>プライバシーポリシー</h1>
+    <p>WillowOnion <span>·</span> <time datetime="2026-12-12">施行日 2026年12月12日</time></p>
+    <div class="note"><svg aria-hidden="true" class="icon lock" viewBox="0 0 24 24"><use href="/symbols.svg#lock"/></svg><div>Wi-Fi の接続情報は初期設定では保存しません。保存を選ぶと、Wi-Fi 名とパスワードを暗号化して端末内に保管します。 <a href="#wifi">保存と削除の方法</a></div></div>
+  </div>
+  <div class="wrap documents">
+    <aside class="toc">
+      <div class="toc-title">目次</div>
+      <nav aria-label="目次">
+        <a href="#scope">運営者と適用範囲</a>
+        <a href="#wifi">Wi-Fi 接続とパスワードの保存</a>
+        <a href="#permissions">アクセス権限とカードとの通信</a>
+        <a href="#files">写真・動画・一般ファイル</a>
+        <a href="#storage">端末での保管と削除</a>
+        <a href="#services">サイトと外部サービス</a>
+        <a href="#email">メールでのお問い合わせと保管期間</a>
+        <a href="#rights">利用者の権利と方針の変更</a>
+      </nav>
+      <details>
+        <summary>目次<svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="目次">
+        <a href="#scope">運営者と適用範囲</a>
+        <a href="#wifi">Wi-Fi 接続とパスワードの保存</a>
+        <a href="#permissions">アクセス権限とカードとの通信</a>
+        <a href="#files">写真・動画・一般ファイル</a>
+        <a href="#storage">端末での保管と削除</a>
+        <a href="#services">サイトと外部サービス</a>
+        <a href="#email">メールでのお問い合わせと保管期間</a>
+        <a href="#rights">利用者の権利と方針の変更</a>
+        </nav>
+      </details>
+    </aside>
+    <div class="article">
+      <section id="scope">
+        <h2>運営者と適用範囲</h2>
+        <p>WillowOnion（버들양파）は個人開発者のブランドです。本方針は Android アプリ FromCard、製品サイト、お問い合わせメールに適用されます。個人情報に関するお問い合わせは <a href="mailto:willowonion.contact@gmail.com">willowonion.contact@gmail.com</a> までお寄せください。</p>
+        <p>アカウント登録は不要です。アプリには広告・利用状況解析用の SDK や、開発者にエラーを自動送信する機能はありません。</p>
+      </section>
+      <section id="wifi">
+        <h2>Wi-Fi 接続とパスワードの保存</h2>
+        <p>FromCard はカードに接続するため、Wi-Fi 名（SSID）とパスワードを Android に渡します。初期設定ではアプリに保存しません。</p>
+        <p>「この端末にWi-Fi名とパスワードを保存」を選択すると、ファイル一覧を読み込んだ後、再接続のためにカードの種類ごとに直近の接続情報を1件、端末に保存します。FlashAir の名前を空欄にして自動検索した場合は、名前を空欄のままパスワードとともに保存します。</p>
+        <p>保存する情報は Android Keystore で管理する鍵を使い、AES-GCM 方式で暗号化します。開発者には送信しません。Eye-Fi の受信ではこの保存オプションは使えません。受信認証に使用するアップロードキーもアプリ設定には保存しません。</p>
+        <p>保存した情報は上書きまたは削除するまで残ります。カードの接続画面で「保存したWi-Fi情報を削除」を選ぶほか、アプリデータの消去やアンインストールでも削除できます。Android が別途記憶したネットワークはシステムの Wi-Fi 設定で削除してください。</p>
+      </section>
+      <section id="permissions">
+        <h2>アクセス権限とカードとの通信</h2>
+        <p>カードの検出と接続のため、Android のバージョンに応じて付近のデバイス、ローカルネットワーク、または位置情報へのアクセス許可を求めます。端末の GPS 位置情報は取得しません。</p>
+        <p>ファイル一覧の取得、転送、削除要求、Eye-Fi の認証と応答はローカルネットワークで行います。旧型カードの HTTP 通信は暗号化されません。信頼できるネットワークでご利用ください。</p>
+      </section>
+      <section id="files">
+        <h2>写真・動画・一般ファイル</h2>
+        <p>一覧表示とプレビューのため、ファイル名、パス、サイズ、更新日時と内容の一部を読み取ります。AndroidX ExifInterface はカメラ、レンズ、撮影日時、露出などの写真情報を端末内で読み取ります。元ファイルにはカメラが記録した GPS 座標が残る場合があります。</p>
+        <p>選択した元ファイルをカードから端末にコピーします。Eye-Fi X2 の受信待機中は、カードから送られた写真と動画を端末に保存します。FlashAir には選択した一般ファイルを送信することもできます。上書きする場合、先にカード上の既存ファイルを端末の <code>Download/FromCard/Backups/</code> にバックアップします。アプリはファイルやメタデータを開発者に送信しません。</p>
+        <p>「SDカードの原本の削除を許可」は初期設定ではオフです。有効にして削除を確定すると、カード上の選択した元ファイルだけが削除されます。端末のコピーとダウンロード履歴は残ります。</p>
+      </section>
+      <section id="storage">
+        <h2>端末での保管と削除</h2>
+        <p>ダウンロードとバックアップは <code>Download/FromCard/</code> 以下に保存します。旧版の保存先は異なる場合があります。共有フォルダのファイルはアプリのアンインストール後も残ります。不要なファイルは Android のファイルアプリで削除してください。</p>
+        <p>アプリ専用領域には起動時のタブ、元ファイルの削除を許可する設定、ダウンロード履歴を保存します。履歴にはカードまたはセッションの ID、ファイルのパス、サイズ、更新日時、保存先 URI が含まれます。Eye-Fi の受信履歴にはカードの MAC アドレスと転送識別値も含まれます。プレビューはメモリに、受信中のデータは一時キャッシュに保管する場合があります。</p>
+        <p>アプリの設定と履歴は Android の「設定 → アプリ → FromCard → ストレージ → データを削除」で消去できます。Android のアプリバックアップは無効です。メーカー独自の端末移行機能やご自身で作成したコピーには、別の設定が適用される場合があります。</p>
+      </section>
+      <section id="services">
+        <h2>サイトと外部サービス</h2>
+        <p>サイトで選択した表示モードはブラウザに保存されます。サイトには独自の広告、解析スクリプト、トラッキング Cookie はありません。サイトをホスティングする GitHub は安全確保のため訪問者の IP アドレスを記録します。</p>
+        <p>アプリで説明書、GitHub、製品サイト、メールを選ぶと、外部アプリで開きます。各事業者の情報の取り扱いには、それぞれのプライバシーポリシーが適用されます。</p><div class="outlinks"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" class="view">GitHub Privacy Statement<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a><a href="https://policies.google.com/privacy" class="view">Google Privacy Policy<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a></div>
+      </section>
+      <section id="email">
+        <h2>メールでのお問い合わせと保管期間</h2>
+        <p>お問い合わせの際は Google の Gmail が送信元アドレス、本文、利用者が添付したファイルを処理します。開発者は回答と不具合の調査に使用し、対応終了後30日以内に保管分を削除します。法令で保管が義務付けられている場合は、その期間に限り保管します。</p>
+        <p>開発者が情報を販売したり、広告目的で提供したりすることはありません。</p>
+      </section>
+      <section id="rights">
+        <h2>利用者の権利と方針の変更</h2>
+        <p>お問い合わせ記録の開示、訂正、削除、利用の制限は開発者にメールでご依頼ください。開発者は端末のファイルを遠隔操作で削除できません。変更内容と施行日はこのページに掲載します。</p>
+      </section>
+      <a href="#top" class="view top">ページ上部へ<svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><use href="/symbols.svg#up"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><a href="/ja/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a><small>© 2026 WillowOnion</small></div>
+    <nav aria-label="サイト情報">
+      <a href="/fromcard/ja/">FromCard</a><a href="/fromcard/privacy/ja/">プライバシーポリシー</a><a href="/fromcard/ja/#licenses">ライセンス</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:willowonion.contact@gmail.com"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+      <a href="https://github.com/willowonion"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

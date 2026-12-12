@@ -2,4 +2,135 @@
 layout: null
 permalink: /fromcard/en/
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>FromCard</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/willowonion.png"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="word" href="/en/"><img class="" src="/willowonion.png" alt="">WillowOnion</a><nav aria-label="Language"><a lang="ko" hreflang="ko" href="/fromcard/">한국어</a> <a lang="en" hreflang="en" href="/fromcard/en/" aria-current="page">English</a> <a lang="ja" hreflang="ja" href="/fromcard/ja/">日本語</a></nav></header><main id="main"><div class="hero"><div><h1>FromCard</h1><h2>Original files from Wi-Fi SD cards to Android</h2><p>An unofficial utility that connects to a card and copies photos, RAW images, videos and other files to Android. Cards may be used in cameras or other compatible SD equipment. Compatibility and power delivery depend on the hardware.</p></div><img class="" src="/fromcard.webp" alt="FromCard"></div><section><h2>Files and previews</h2><p>Browse JPEG or RAW files, or select a paired RAW+JPEG capture. View EXIF information and previews for supported RAW and video files. Preview availability depends on the format and card.</p><div class="row"><figure><img class="" src="/fromcard-connect.webp" alt="Wi-Fi card picker · build 25 app interface"><figcaption>Wi-Fi card picker · build 25 app interface</figcaption></figure><figure><img class="" src="/fromcard-settings.webp" alt="License screen from an earlier Android test build"><figcaption>License screen from an earlier Android test build</figcaption></figure></div></section><section><h2>Card compatibility</h2><table><tr><th scope="row">FlashAir</th><td>Primary implementation. Hardware testing pending.</td></tr><tr><th scope="row">ez Share · Transcend Wi-Fi SD · PQI Air Card</th><td>Experimental browsing and download. Hardware testing pending.</td></tr><tr><th scope="row">Eye-Fi X2</th><td>Experimental receiver. Requires an existing upload key. Mobi models are unsupported.</td></tr><tr><th scope="row">URAS</th><td>Connection test for ez Share-style responses</td></tr></table></section><section><h2>Connecting and saving</h2><ol><li>Insert the card and power the host device. Keep it powered during transfer.</li><li>Choose the model in Connect Wi-Fi card and approve Android’s network prompt. If already connected, choose Open connected card.</li><li>Select files and tap Download. See Settings → User guide for model-specific setup.</li></ol><p><code>Download/FromCard/</code> · Photos / RAW / Videos / Files</p></section><section><h2>Installation and release history</h2><p>Requires Android 10 or later. Users with repository access can find APKs and version notes in GitHub Releases. Open the downloaded APK in Android and confirm installation. The previous test app and the new production package install separately. Google Play distribution is being prepared.</p><a class="" href="https://github.com/willowonion/FromCard/releases">GitHub Releases</a></section><section><h2>Known limitations and reports</h2><p>Camera sleep may interrupt transfers. The new package starts with separate settings and download history. For compatibility reports, include your card and host model, Android version, build and steps to reproduce. Keep passwords and Eye-Fi keys private.</p><a class="" href="mailto:willowonion.contact@gmail.com">willowonion.contact@gmail.com</a></section><section><h2>Licenses and trademarks</h2><p>AndroidX ExifInterface and runtime dependencies use Apache License 2.0. The Pretendard font uses SIL Open Font License 1.1. The app’s license screen lists the notices and protocol references. No public redistribution license has been granted for the FromCard application code.</p><p>FlashAir is a trademark of KIOXIA. ez Share, Transcend and PQI are trademarks of LZeal Information Technology, Transcend Information and Power Quotient International respectively. Eye-Fi and other marks belong to their respective owners.</p></section></main><footer><span>© 2026 WillowOnion</span><a class="" href="/fromcard/en/">FromCard</a><a class="" href="/fromcard/privacy/en/">Privacy policy</a><a class="" href="mailto:willowonion.contact@gmail.com">Contact</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FromCard · WillowOnion</title>
+  <meta name="description" content="A third-party Android app for transferring photos, videos and files directly from a Wi-Fi SD card. Use it with cameras or other devices that support and power the card.">
+  <link rel="canonical" href="https://willowonion.github.io/fromcard/en/">
+  <link rel="alternate" hreflang="ko" href="https://willowonion.github.io/fromcard/">
+  <link rel="alternate" hreflang="en" href="https://willowonion.github.io/fromcard/en/">
+  <link rel="alternate" hreflang="ja" href="https://willowonion.github.io/fromcard/ja/">
+  <link rel="icon" href="/fromcard.webp">
+  <link rel="preload" href="/willow.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { const theme=localStorage.getItem('appearance'); if (['dark','light'].includes(theme)) document.documentElement.dataset.theme=theme; } catch {}</script>
+  <link rel="stylesheet" href="/style.css?v=29">
+  <script defer src="/site.js?v=29"></script>
+</head>
+<body class="product" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap bar">
+    <a href="/en/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a>
+    <nav class="wide" aria-label="Menu"><a href="/en/">Home</a><a href="/fromcard/en/" aria-current="page">FromCard</a><a href="/fromcard/privacy/en/">Privacy policy</a></nav>
+    <div class="utilities">
+      <details class="languages">
+        <summary aria-label="Language"><svg aria-hidden="true" class="icon globe" viewBox="0 0 24 24"><use href="/symbols.svg#globe"/></svg><span>English</span><svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="Language"><a lang="ko" hreflang="ko" href="/fromcard/">한국어</a><a lang="en" hreflang="en" href="/fromcard/en/" aria-current="page">English</a><a lang="ja" hreflang="ja" href="/fromcard/ja/">日本語</a></nav>
+      </details>
+      <button class="theme" type="button" aria-label="Dark mode" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><use href="/symbols.svg#moon"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><use href="/symbols.svg#sun"/></svg></button>
+      <details class="mobile-menu">
+        <summary aria-label="Menu"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><use href="/symbols.svg#menu"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><use href="/symbols.svg#close"/></svg></summary>
+        <nav aria-label="Menu"><a href="/en/">Home</a><a href="/fromcard/en/" aria-current="page">FromCard</a><a href="/fromcard/privacy/en/">Privacy policy</a><a href="https://github.com/willowonion">GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="product-hero">
+    <div class="wrap">
+      <div class="lead">
+        <h1 class="titleline"><img width="68" height="68" alt="" src="/fromcard.webp"><span>From<span>Card</span></span></h1>
+        <h2>From your Wi-Fi SD card<br>straight to Android</h2>
+        <p class="summary">A third-party Android app for transferring photos, videos and files directly from a Wi-Fi SD card. Use it with cameras or other devices that support and power the card.</p>
+        <div class="actions"><a href="#install" class="btn primary">Installation<svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><use href="/symbols.svg#down"/></svg></a><a href="#guide" class="btn secondary">User guide<svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><use href="/symbols.svg#right"/></svg></a></div>
+        <p class="meta">Android 10+ <span>·</span> 1.0.0 <span>·</span> Build 29</p>
+      </div>
+      <div class="showcase">
+        <div class="print first"><img alt="" src="/tetons.jpg"></div>
+        <div class="print second"><img alt="" src="/prismatic.jpg"></div>
+        <div class="phone"><img src="/gallery-en.webp" alt="Sample photos in the FromCard library" width="780" height="1600" loading="eager"></div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap documents">
+    <aside class="toc">
+      <div class="toc-title">On this page</div>
+      <nav aria-label="On this page">
+        <a href="#features">Features</a>
+        <a href="#cards">Card compatibility</a>
+        <a href="#install">Install and update</a>
+        <a href="#guide">Connect and download</a>
+        <a href="#flashair">FlashAir writes and deletion</a>
+        <a href="#support">Limitations and reports</a>
+        <a href="#licenses">Licenses and trademarks</a>
+      </nav>
+      <details>
+        <summary>On this page<svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="On this page">
+        <a href="#features">Features</a>
+        <a href="#cards">Card compatibility</a>
+        <a href="#install">Install and update</a>
+        <a href="#guide">Connect and download</a>
+        <a href="#flashair">FlashAir writes and deletion</a>
+        <a href="#support">Limitations and reports</a>
+        <a href="#licenses">Licenses and trademarks</a>
+        </nav>
+      </details>
+    </aside>
+    <div class="article">
+      <section id="features">
+        <h2>Features</h2>
+        <div class="features"><figure><div class="phone"><img src="/gallery-en.webp" alt="Choose originals" width="780" height="1600" loading="lazy"></div><figcaption><h3>Choose originals</h3><p>Select a RAW+JPEG pair or just one format. See EXIF details and preview supported RAW files and videos.</p></figcaption></figure><figure><div class="phone"><img src="/connect-en.webp" alt="Direct connection" width="780" height="1600" loading="lazy"></div><figcaption><h3>Direct connection</h3><p>Join the card’s Wi-Fi and transfer files without an account. You can choose to save connection details on this device.</p></figcaption></figure><figure><div class="phone"><img src="/settings-en.webp" alt="Manage files" width="780" height="1600" loading="lazy"></div><figcaption><h3>Manage files</h3><p>Track completed imports and choose a start tab. FlashAir also supports experimental file uploads and optional deletion.</p></figcaption></figure></div><small>Build 29 interface with sample files</small>
+      </section>
+      <section id="cards">
+        <h2>Card compatibility</h2>
+        <table><tbody><tr><th scope="row">FlashAir</th><td>Connection, photo browsing and file overwrite tested with an E-PM2 and W-04. Deletion awaits hardware testing.</td></tr><tr><th scope="row">ez Share · Transcend Wi-Fi SD · PQI Air Card</th><td>Experimental browsing and downloads. Not yet tested on hardware.</td></tr><tr><th scope="row">Eye-Fi X2</th><td>Experimental reception only. Requires an existing upload key. Mobi models are unsupported.</td></tr><tr><th scope="row">URAS</th><td>Connection test for cards that may use the ez Share format.</td></tr></tbody></table>
+      </section>
+      <section id="install">
+        <h2>Install and update</h2>
+        <p>For versions already published, open the APK from GitHub Releases on Android 10 or later and follow the installation prompts. Repository access is required.</p>
+        <p>Build 29 is awaiting release signing. The release version installs separately from the test app. FromCard is not on Google Play.</p><a href="https://github.com/willowonion/FromCard/releases" class="btn primary"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub Releases<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a><h3>1.0.0 · Build 29</h3><p>Optional FlashAir deletion is new in this build. Select downloaded files only, review each path, type and size, then check the updated free space if the card reports it.</p>
+      </section>
+      <section id="guide">
+        <h2>Connect and download</h2>
+        <ol><li>Insert the card and turn on the device. Keep it awake during transfers.</li><li>Choose your card in the Wi-Fi card menu and accept the Android connection request. If already connected, open the connected card.</li><li>Select photos, videos or files and download them. See the guide under Settings for initial setup by card.</li></ol><p><code>Download/FromCard/</code> · Photos / RAW / Videos / Files</p><a href="/fromcard/privacy/en/#wifi" class="view">Manage Wi-Fi credentials<svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><use href="/symbols.svg#right"/></svg></a>
+      </section>
+      <section id="flashair">
+        <h2>FlashAir writes and deletion</h2>
+        <p>FlashAir requires UPLOAD=1. In Files, send ordinary files to the root or an existing folder. Overwriting first backs up the old file to Download/FromCard/Backups/ on the phone.</p>
+        <p>Deletion is off by default. Once enabled, deleting only the JPEG keeps its paired RAW. Deletion cannot be undone. Copies on the phone remain intact.</p><p class="warning">Check a backup and stop recording or shooting first. Keep power on during the operation. Restart the camera before shooting again, even after an error.</p>
+      </section>
+      <section id="support">
+        <h2>Limitations and reports</h2>
+        <p>Sleep can interrupt transfers. Preview availability varies by card and file. Settings and import history do not migrate automatically between packages.</p>
+        <p>Include the card, device, Android version, app build and steps to reproduce. Leave out passwords and Eye-Fi keys.</p><a href="mailto:willowonion.contact@gmail.com" class="view"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+      </section>
+      <section id="licenses">
+        <h2>Licenses and trademarks</h2>
+        <p>The app uses AndroidX ExifInterface and runtime dependencies under Apache 2.0, and Pretendard under SIL OFL 1.1. See Settings for license texts and protocol references. No public redistribution license is assigned to FromCard’s own code.</p>
+        <p>FlashAir belongs to KIOXIA, ez Share to LZeal Information Technology, Transcend to Transcend Information and PQI to Power Quotient International. Eye-Fi and other trademarks belong to their respective owners.</p>
+        <p>This site serves local subsets of these open fonts. <a href="/Pretendard-LICENSE.txt">Pretendard</a> · <a href="/NotoSansJP-LICENSE.txt">Noto Sans CJK JP</a> (SIL OFL 1.1)</p>
+        <p>The camera illustration was created with generative AI. Sample photography · <a href="https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg">Ansel Adams / National Archives</a> · <a href="https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring.jpg">Jim Peaco / NPS</a> · <a href="https://commons.wikimedia.org/wiki/File:AS08-14-2383.jpg">William Anders / NASA</a></p>
+      </section>
+      <a href="#top" class="view top">Back to top<svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><use href="/symbols.svg#up"/></svg></a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><a href="/en/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a><small>© 2026 WillowOnion</small></div>
+    <nav aria-label="Site information">
+      <a href="/fromcard/en/">FromCard</a><a href="/fromcard/privacy/en/">Privacy policy</a><a href="/fromcard/en/#licenses">Licenses</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:willowonion.contact@gmail.com"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+      <a href="https://github.com/willowonion"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
