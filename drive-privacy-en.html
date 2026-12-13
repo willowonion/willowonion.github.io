@@ -1,0 +1,91 @@
+---
+layout: null
+permalink: /drive/privacy/en/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy policy · Damgowa Drive</title>
+  <meta name="description" content="The app does not send NAS passwords or files to the developer. Learn how to review local records and safely clear cached files.">
+  <link rel="canonical" href="https://willowonion.github.io/drive/privacy/en/">
+  <link rel="alternate" hreflang="ko" href="https://willowonion.github.io/drive/privacy/">
+  <link rel="alternate" hreflang="en" href="https://willowonion.github.io/drive/privacy/en/">
+  <link rel="alternate" hreflang="ja" href="https://willowonion.github.io/drive/privacy/ja/">
+  <link rel="icon" href="/drive.png">
+  <link rel="preload" href="/willow.woff2?v=30" as="font" type="font/woff2" crossorigin>
+  <script>try { const theme=localStorage.getItem('appearance'); if (['dark','light'].includes(theme)) document.documentElement.dataset.theme=theme; } catch {}</script>
+  <link rel="stylesheet" href="/style.css?v=30-card">
+  <script defer src="/site.js?v=29"></script>
+  <link rel="stylesheet" href="/drive.css?v=editions-1">
+</head>
+<body class="drive-page privacy" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap bar">
+    <a href="/en/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a>
+    <nav class="wide" aria-label="Menu"><a href="/en/">Home</a><a href="/drive/en/">Damgowa Drive</a><a href="/drive/privacy/en/" aria-current="page">Privacy policy</a></nav>
+    <div class="utilities">
+      <details class="languages">
+        <summary aria-label="Language"><svg aria-hidden="true" class="icon globe" viewBox="0 0 24 24"><use href="/symbols.svg#globe"/></svg><span>English</span><svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary>
+        <nav aria-label="Language"><a lang="ko" hreflang="ko" href="/drive/privacy/">한국어</a><a lang="en" hreflang="en" href="/drive/privacy/en/" aria-current="page">English</a><a lang="ja" hreflang="ja" href="/drive/privacy/ja/">日本語</a></nav>
+      </details>
+      <button class="theme" type="button" aria-label="Dark mode" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><use href="/symbols.svg#moon"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><use href="/symbols.svg#sun"/></svg></button>
+      <details class="mobile-menu">
+        <summary aria-label="Menu"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><use href="/symbols.svg#menu"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><use href="/symbols.svg#close"/></svg></summary>
+        <nav aria-label="Menu"><a href="/en/">Home</a><a href="/drive/en/">Damgowa Drive</a><a href="/drive/privacy/en/" aria-current="page">Privacy policy</a><a href="https://github.com/willowonion/DamgowaDrive-Releases">GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a></nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<div class="wrap policy-head">
+ <a href="/drive/en/" class="product-link"><img alt="" width="26" height="26" src="/drive.png"> Damgowa Drive</a>
+ <h1>Privacy policy</h1><p>WillowOnion <span>·</span> <time datetime="2026-12-13">Effective December 13, 2026</time></p>
+ <div class="note"><svg aria-hidden="true" class="icon lock" viewBox="0 0 24 24"><use href="/symbols.svg#lock"/></svg><div>The app does not send NAS passwords or files to the developer. Learn how to review local records and safely clear cached files.</div></div></div>
+<div class="wrap documents">
+<aside class="toc"><div class="toc-title">On this page</div><nav aria-label="On this page"><a href="#scope">Who is responsible?</a>
+<a href="#data">What the app processes</a>
+<a href="#storage">Storage and retention</a>
+<a href="#delete">Review and deletion</a>
+<a href="#site">Website and other services</a>
+<a href="#rights">Contact and your rights</a></nav>
+<details><summary>On this page<svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24"><use href="/symbols.svg#chevron"/></svg></summary><nav aria-label="On this page"><a href="#scope">Who is responsible?</a>
+<a href="#data">What the app processes</a>
+<a href="#storage">Storage and retention</a>
+<a href="#delete">Review and deletion</a>
+<a href="#site">Website and other services</a>
+<a href="#rights">Contact and your rights</a></nav></details></aside>
+<div class="article"><section id="scope"><h2>Who is responsible?</h2>
+<p>WillowOnion is an independent developer. This policy covers Damgowa Drive for Windows, its website and support email. Contact the developer responsible for privacy at <a href="mailto:willowonion.contact@gmail.com">willowonion.contact@gmail.com</a>.</p></section>
+<section id="data"><h2>What the app processes</h2>
+<p>The app has no sign-up, ads, analytics or automatic error reporting. WillowOnion does not collect your NAS credentials or files through the app. Your PC uses the server address, port, sign-in details, folder paths, letters and settings to connect and recover sessions. Automatic selection can use network identifiers, IP addresses and a registered MAC address to recognize your local network.</p><p>Windows SMB or a separate rclone process sends authentication data, requested paths and file contents to the server you select. Your server and network operators may keep records including IP addresses under their own policies. Use HTTPS because HTTP can expose data in transit. WebDAV control uses an authenticated loopback connection on the PC.</p></section>
+<section id="storage"><h2>Storage and retention</h2>
+<p><strong>Cloud</strong> · %LOCALAPPDATA%\WillowOnion\DamgowaDrive.CloudBeta</p><p>If you enable Cloud automatic uploads, the names and contents of new, edited and local-only files in existing NAS folders on registered shares are sent to your NAS via HTTPS WebDAV, even on a local network. The app may read server data to check versions and create conflict copies. This setting is off by default.</p><p>Windows DPAPI protects credentials and upload records (paths, identifiers, sizes, times, hashes and server versions) for the current user. Records remain when uploads are disabled and are removed when you unregister. File names and downloaded content are not encrypted by this mechanism and can remain on the PC.</p><p><strong>Mount</strong></p>
+<p>%LOCALAPPDATA%\WillowOnion\DamgowaDrive</p><p>Windows DPAPI protects profiles.bin, .smb and .session for the current user. Profiles remain until deleted. Clean disconnection clears the related session record. Recovery records may remain after interruption.</p><p>The cache can contain real files and paths, including unsent changes. The default is Writes with targets of 10 GiB and 24 hours. Full also caches reads. Active or pending data can stay longer. Removing a profile does not erase its cache.</p><p>events.log records time, drive letter and status codes. After 512 KiB the next entry rotates the file, keeping one previous copy until replaced or manually deleted. The app does not separately encrypt caches or logs. Drive letters and icon paths may remain in the user registry. Windows manages its own connections and recent file history.</p></section>
+<section id="delete"><h2>Review and deletion</h2>
+<p>In Cloud, back up local-only files, disconnect, unregister the library and check for remaining local copies.</p><p><strong>Mount</strong></p>
+<p>Disconnect to edit or delete a profile. To clear local data, confirm uploads on the NAS, disconnect normally and quit from the tray. Delete the folder above and empty the recycle bin. Deleting pending files can cause data loss. Removing the app folder leaves local settings. Deleting a profile leaves the originals on the NAS.</p></section>
+<section id="site"><h2>Website and other services</h2>
+<p>Your browser stores the selected theme under appearance until you clear site data. The developer adds no visit analytics. GitHub Pages logs IP addresses for security. GitHub downloads, WinFsp and email providers may process data abroad under their own policies. Do not share private details in public issues.</p><p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> · <a href="https://policies.google.com/privacy">Google</a></p></section>
+<section id="rights"><h2>Contact and your rights</h2>
+<p>Email is optional. Google Gmail handles your address, message and attachments for support and troubleshooting. Never include passwords, recovery data, real server addresses or private files. Unless retention is legally required, the developer deletes support copies including attachments and empties the trash within 30 days of case closure. Inquiry data is not sold or disclosed to others without consent or legal obligation.</p><p>You or your legal representative can contact the developer for access, correction, deletion, restriction, withdrawal of consent or complaints. Requests are handled under applicable law after checking identity or authorization. The developer cannot remotely erase your PC or NAS. In Korea you can also contact KISA at 118. Changes are posted here with their effective date.</p><p><a href="https://www.kisa.or.kr/118">KISA 118</a></p><p><a href="https://github.com/winfsp/winfsp">WinFsp - Windows File System Proxy, Copyright (C) Bill Zissimopoulos</a></p></section>
+<a href="#top" class="view top">Back to top<svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><use href="/symbols.svg#up"/></svg></a>
+</div></div>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><a href="/en/" class="brand"><img src="/willowonion.png" width="44" height="44" alt="">WillowOnion</a><small>© 2026 WillowOnion</small></div>
+    <nav aria-label="Site information">
+      <a href="/drive/en/">Damgowa Drive</a><a href="/drive/privacy/en/">Privacy policy</a><a href="/drive/en/#licenses">Licenses</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:willowonion.contact@gmail.com"><svg aria-hidden="true" class="icon mail" viewBox="0 0 24 24"><use href="/symbols.svg#mail"/></svg>willowonion.contact@gmail.com</a>
+      <a href="https://github.com/willowonion/DamgowaDrive-Releases"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24"><use href="/symbols.svg#github"/></svg>GitHub<svg aria-hidden="true" class="icon launch" viewBox="0 0 24 24"><use href="/symbols.svg#launch"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
